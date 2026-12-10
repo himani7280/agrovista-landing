@@ -1,0 +1,660 @@
+{
+  "Agri": {
+    "fonts": {
+      "googleFontsHref": "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&family=Instrument+Serif:ital@0;1&display=swap",
+      "heading": {
+        "family": "Instrument Serif",
+        "fontFamily": "\"Instrument Serif\", Georgia, serif",
+        "cssVariable": "--font-serif",
+        "weights": [
+          "400"
+        ]
+      },
+      "body": {
+        "family": "Hanken Grotesk",
+        "fontFamily": "\"Hanken Grotesk\", system-ui, sans-serif",
+        "cssVariable": "--font-body",
+        "weights": [
+          "100..900"
+        ]
+      }
+    },
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Header": "AgriHeader1",
+          "Footer": "AgriFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "AgriHero1"
+              },
+              {
+                "key": "About",
+                "component": "AgriAbout1"
+              },
+              {
+                "key": "Services",
+                "component": "AgriServices1"
+              },
+              {
+                "key": "Banner",
+                "component": "AgriBanner1"
+              },
+              {
+                "key": "HowItWorks",
+                "component": "AgriHowItWorks1"
+              },
+              {
+                "key": "Promise",
+                "component": "AgriPromise1"
+              },
+              {
+                "key": "Pricing",
+                "component": "AgriPricing1"
+              },
+              {
+                "key": "Gallery",
+                "component": "AgriGallery1"
+              },
+              {
+                "key": "Story",
+                "component": "AgriStory1"
+              },
+              {
+                "key": "Faq",
+                "component": "AgriFaq1"
+              },
+              {
+                "key": "Cta",
+                "component": "AgriCta1"
+              },
+              {
+                "key": "Contact",
+                "component": "AgriContact1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Hero": {
+        "variants": {
+          "AgriHero1": {
+            "eyebrow": "Agriculture & AgriTech",
+            "headline": [
+              "Where tradition",
+              "meets *technology.*"
+            ],
+            "cta": {
+              "label": "Book a free soil test",
+              "href": "#cta"
+            },
+            "image": "/images/hero-sunset-field.webp",
+            "portrait": {
+              "image": "/images/farmers-tractor.webp",
+              "alt": "Farmers preparing a flooded paddy field with a tractor and oxen"
+            },
+            "ring": "SOIL • CROPS • WATER • MARKET •",
+            "stats": [
+              {
+                "to": 120,
+                "suffix": "k+",
+                "label": [
+                  "Farmers",
+                  "onboarded"
+                ]
+              },
+              {
+                "to": 1.2,
+                "suffix": "M",
+                "decimals": 1,
+                "label": [
+                  "Acres",
+                  "monitored"
+                ]
+              },
+              {
+                "to": 14,
+                "suffix": "",
+                "label": [
+                  "States",
+                  "covered"
+                ]
+              },
+              {
+                "to": 42,
+                "suffix": "%",
+                "label": [
+                  "Average yield",
+                  "uplift"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "AgriAbout1": {
+            "title": "About *us*",
+            "parts": [
+              {
+                "kind": "text",
+                "text": "Farmers have always known the land. We help them"
+              },
+              {
+                "kind": "photo",
+                "src": "/images/about-vineyard.webp",
+                "alt": "Green vineyard rows below rolling hills"
+              },
+              {
+                "kind": "text",
+                "text": "read the soil,"
+              },
+              {
+                "kind": "photo",
+                "src": "/images/about-tractor-aerial.webp",
+                "alt": "Aerial view of a tractor working a field"
+              },
+              {
+                "kind": "text",
+                "text": "watch every row, and"
+              },
+              {
+                "kind": "photo",
+                "src": "/images/about-wheat-grains.webp",
+                "alt": "Close-up of harvested wheat grains"
+              },
+              {
+                "kind": "text",
+                "text": "sell for what the harvest is truly worth."
+              }
+            ]
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "AgriServices1": {
+            "title": "Our *services*",
+            "text": "Four services. One app. Use only what your farm needs.",
+            "items": [
+              {
+                "n": "01",
+                "title": "Soil testing",
+                "body": "Send a sample, get a clear report in 48 hours: what your soil lacks, which fertiliser to buy, and how much.",
+                "image": "/images/soil-scoop.webp",
+                "alt": "Dark soil in a garden scoop"
+              },
+              {
+                "n": "02",
+                "title": "Crop watch from above",
+                "body": "Drones fly your fields every week. We flag dry patches, pests and weak rows before you can see them.",
+                "image": "/images/aerial-crop-rows.webp",
+                "alt": "Aerial view of crop rows"
+              },
+              {
+                "n": "03",
+                "title": "Irrigation that listens",
+                "body": "Moisture sensors and the weather forecast decide when to water, so the pump runs only when it should.",
+                "image": "/images/young-crops.webp",
+                "alt": "Young crop shoots in evening light"
+              },
+              {
+                "n": "04",
+                "title": "Nursery and seedlings",
+                "body": "Disease-free seedlings from our partner nurseries, delivered to your village at the right week.",
+                "image": "/images/seedling-hand.webp",
+                "alt": "A hand planting a seedling"
+              }
+            ]
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "AgriBanner1": {
+            "image": "/images/corn-rows.webp",
+            "alt": "Healthy corn plants growing in dark soil",
+            "text": "Every season is a bet. We help you make it a *better one.*"
+          }
+        }
+      },
+      "HowItWorks": {
+        "variants": {
+          "AgriHowItWorks1": {
+            "title": "How it *works*",
+            "image": "/images/fresh-harvest.webp",
+            "alt": "Baskets of fresh carrots, cucumbers and chillies",
+            "steps": [
+              {
+                "n": "01",
+                "title": "Tell us about your land",
+                "body": "Share your location and crop on WhatsApp. No forms, no app download needed to start."
+              },
+              {
+                "n": "02",
+                "title": "We test and watch",
+                "body": "Soil sample, sensor and drone data come together into one simple weekly plan for your field."
+              },
+              {
+                "n": "03",
+                "title": "You grow and sell",
+                "body": "Follow the plan, then list your harvest to verified buyers. Money goes straight to your bank."
+              }
+            ]
+          }
+        }
+      },
+      "Promise": {
+        "variants": {
+          "AgriPromise1": {
+            "title": "Growing today, *protecting tomorrow.*",
+            "text": "Good farming should leave the land better than we found it. Every plan we make is built around three promises.",
+            "image": "/images/promise-tea-field.webp",
+            "alt": "Fresh green crop leaves in a field under a sunset sky",
+            "stat": {
+              "value": "38%",
+              "label": "less water used",
+              "note": "per acre, on average"
+            },
+            "pillars": [
+              {
+                "icon": "sprout",
+                "title": "Healthier soil",
+                "body": "Test-led fertiliser use cuts waste and slowly rebuilds organic matter."
+              },
+              {
+                "icon": "droplet",
+                "title": "Less water",
+                "body": "Timed irrigation saves up to 38% of water and pumping energy."
+              },
+              {
+                "icon": "coin",
+                "title": "Fairer income",
+                "body": "Selling directly means more of every sale stays with the farmer."
+              }
+            ]
+          }
+        }
+      },
+      "Pricing": {
+        "variants": {
+          "AgriPricing1": {
+            "title": "Our *pricing*",
+            "text": "Pay once a season, not every month. Sample prices for this demo.",
+            "popularLabel": "Most popular",
+            "ctaHref": "#cta",
+            "plans": [
+              {
+                "name": "Seed",
+                "price": "Free",
+                "per": "forever",
+                "blurb": "Try AgroVista on one small plot.",
+                "features": [
+                  "1 soil test",
+                  "Daily crop price updates",
+                  "Advice on WhatsApp",
+                  "Up to 2 acres"
+                ],
+                "cta": "Start free"
+              },
+              {
+                "name": "Grow",
+                "price": "₹1,499",
+                "per": "per season",
+                "blurb": "Everything a working farm needs.",
+                "features": [
+                  "Weekly drone crop scans",
+                  "Smart irrigation alerts",
+                  "Unlimited soil tests",
+                  "Chat with an agronomist",
+                  "Up to 10 acres"
+                ],
+                "cta": "Choose Grow",
+                "featured": true
+              },
+              {
+                "name": "Harvest",
+                "price": "₹3,999",
+                "per": "per season",
+                "blurb": "For large farms and cooperatives.",
+                "features": [
+                  "Moisture sensors included",
+                  "Priority buyer matching",
+                  "Dedicated agronomist",
+                  "Team accounts",
+                  "Up to 50 acres"
+                ],
+                "cta": "Talk to us"
+              }
+            ]
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "AgriGallery1": {
+            "title": "Our *gallery*",
+            "text": "Ten moments from the fields, polyhouses and pastures we work with. Tap any photo to view it larger.",
+            "photos": [
+              {
+                "src": "/images/gallery-strawberry-picking.webp",
+                "alt": "Hand picking strawberries into baskets on straw",
+                "caption": "Picking by hand",
+                "tag": "Harvest",
+                "span": "col-span-2 row-span-2"
+              },
+              {
+                "src": "/images/gallery-barn.webp",
+                "alt": "A wooden barn and silo in golden evening light",
+                "caption": "Evening light over the farm",
+                "tag": "Landscape",
+                "span": "col-span-2"
+              },
+              {
+                "src": "/images/gallery-polyhouse.webp",
+                "alt": "Inside a green polyhouse full of plants",
+                "caption": "Inside the polyhouse",
+                "tag": "Protected farming",
+                "span": ""
+              },
+              {
+                "src": "/images/gallery-sunflower.webp",
+                "alt": "A sunflower in bloom against a blue sky",
+                "caption": "Sunflower season",
+                "tag": "Crops",
+                "span": "row-span-2"
+              },
+              {
+                "src": "/images/gallery-solar.webp",
+                "alt": "Rows of solar panels in an open field",
+                "caption": "Solar power for the farm",
+                "tag": "Agritech",
+                "span": ""
+              },
+              {
+                "src": "/images/gallery-soil-hands.webp",
+                "alt": "Hands holding a handful of rich dark soil",
+                "caption": "Know your soil",
+                "tag": "Soil health",
+                "span": "row-span-2"
+              },
+              {
+                "src": "/images/gallery-carrots.webp",
+                "alt": "Fresh carrots and leeks on a farm market stall",
+                "caption": "Fresh from the soil",
+                "tag": "Harvest",
+                "span": ""
+              },
+              {
+                "src": "/images/gallery-veg-market.webp",
+                "alt": "Colourful fresh vegetables piled at a farm market",
+                "caption": "Market-day colours",
+                "tag": "Marketplace",
+                "span": ""
+              },
+              {
+                "src": "/images/gallery-strawberries.webp",
+                "alt": "Hands holding freshly picked strawberries",
+                "caption": "Freshly picked",
+                "tag": "Harvest",
+                "span": ""
+              },
+              {
+                "src": "/images/gallery-green-leaves.webp",
+                "alt": "Dense dark green leaves up close",
+                "caption": "Healthy canopy",
+                "tag": "Crops",
+                "span": ""
+              }
+            ]
+          }
+        }
+      },
+      "Story": {
+        "variants": {
+          "AgriStory1": {
+            "title": "Our *stories*",
+            "eyebrow": "A farmer's words",
+            "quote": "I used to water by guesswork. Now my phone tells me exactly when to water, and my yield went up by a third in a single season.",
+            "author": "Sunita Devi",
+            "role": "vegetable and wheat farmer, 4 acres",
+            "image": "/images/story-farmer.webp",
+            "alt": "A farmer planting seedlings in a field at sunrise"
+          }
+        }
+      },
+      "Faq": {
+        "variants": {
+          "AgriFaq1": {
+            "title": "*FAQ*",
+            "text": "Got questions? Can't find your answer? Call or WhatsApp us and an agronomist will help, in your language.",
+            "cta": {
+              "label": "Contact us",
+              "href": "#contact"
+            },
+            "items": [
+              {
+                "q": "Do I need a smartphone?",
+                "a": "No. You can start on WhatsApp with any basic Android phone, and we also support voice calls in your language."
+              },
+              {
+                "q": "How does the soil test work?",
+                "a": "We send a simple kit to your village. You mail back a small sample, and your report reaches you on WhatsApp within 48 hours."
+              },
+              {
+                "q": "Which crops and regions do you cover?",
+                "a": "Wheat, paddy, cotton, sugarcane, maize, vegetables and fruit across 14 states, and we are adding more every season."
+              },
+              {
+                "q": "Does it work without internet?",
+                "a": "Yes. Field data is saved on your phone and syncs automatically when you are back in range."
+              },
+              {
+                "q": "Who buys my harvest?",
+                "a": "Verified restaurants, retailers and processors. You see the rate before you decide, and payment comes to your bank the same day."
+              },
+              {
+                "q": "Can I cancel anytime?",
+                "a": "Yes. Plans are per season, there are no hidden charges, and the free plan never expires."
+              }
+            ]
+          }
+        }
+      },
+      "Cta": {
+        "variants": {
+          "AgriCta1": {
+            "eyebrow": "Start today",
+            "title": "Your first soil test is *on us.*",
+            "text": "Leave your email and an agronomist will call you within a day. No card, no spam.",
+            "image": "/images/seedling-pots.webp",
+            "form": {
+              "emailLabel": "Email address",
+              "placeholder": "Your email address",
+              "button": "Book my test →",
+              "thanks": "Thank you! Our agronomist will reach out within a day."
+            }
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "AgriContact1": {
+            "eyebrow": "Get in touch",
+            "title": "Contact *us*",
+            "details": [
+              {
+                "label": "Email",
+                "type": "email"
+              },
+              {
+                "label": "Call / WhatsApp",
+                "type": "phone"
+              },
+              {
+                "label": "Office",
+                "type": "address"
+              },
+              {
+                "label": "Hours",
+                "type": "hours"
+              }
+            ],
+            "form": {
+              "badge": "Free call back · 24 hrs",
+              "namePlaceholder": "Your name *",
+              "nameLabel": "Full name",
+              "phonePlaceholder": "Phone / WhatsApp *",
+              "phoneLabel": "Phone or WhatsApp number",
+              "interestLabel": "I need help with",
+              "interests": [
+                "Soil test",
+                "Crop watch",
+                "Sell harvest"
+              ],
+              "submit": "Call me back",
+              "thanksTitle": "Thank you!",
+              "thanksText": "We will call you back within 24 hours.",
+              "again": "Send another request"
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "site": {
+      "name": "AgroVista",
+      "tagline": "Agriculture & AgriTech",
+      "title": "AgroVista — Agriculture & AgriTech",
+      "description": "Soil testing, crop monitoring, smart irrigation and a fair market for farmers. Practical agritech, built with farmers.",
+      "logo": "/logo.png",
+      "logoLight": "/logo-light.png",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+100000000000",
+      "email": "info@xyz.com",
+      "address": "350 Fifth Avenue, New York, NY 10118, USA",
+      "hours": "Mon – Sat, 9 am – 7 pm",
+      "socials": [
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com",
+          "icon": "instagram"
+        },
+        {
+          "label": "YouTube",
+          "href": "https://www.youtube.com",
+          "icon": "youtube"
+        },
+        {
+          "label": "X",
+          "href": "https://x.com",
+          "icon": "x"
+        },
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com",
+          "icon": "facebook"
+        }
+      ],
+      "cta": {
+        "label": "Contact Us",
+        "href": "#contact"
+      },
+      "poweredBy": {
+        "label": "Lestow",
+        "href": "https://lestow.com"
+      },
+      "copyright": "Copyright © 2026 AgroVista. All rights reserved. Powered by"
+    },
+    "nav": [
+      {
+        "label": "Home",
+        "href": "#top"
+      },
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Services",
+        "href": "#work"
+      },
+      {
+        "label": "How it works",
+        "href": "#how"
+      },
+      {
+        "label": "Pricing",
+        "href": "#pricing"
+      },
+      {
+        "label": "Gallery",
+        "href": "#gallery"
+      },
+      {
+        "label": "Stories",
+        "href": "#story"
+      },
+      {
+        "label": "FAQ",
+        "href": "#faq"
+      }
+    ],
+    "footer": {
+      "title": "Let's grow something *together.*",
+      "columns": [
+        {
+          "title": "Explore",
+          "links": [
+            {
+              "label": "Home",
+              "href": "#top"
+            },
+            {
+              "label": "About",
+              "href": "#about"
+            },
+            {
+              "label": "Services",
+              "href": "#work"
+            },
+            {
+              "label": "How it works",
+              "href": "#how"
+            }
+          ]
+        },
+        {
+          "title": "More",
+          "links": [
+            {
+              "label": "Pricing",
+              "href": "#pricing"
+            },
+            {
+              "label": "Gallery",
+              "href": "#gallery"
+            },
+            {
+              "label": "Farmer stories",
+              "href": "#story"
+            },
+            {
+              "label": "FAQ",
+              "href": "#faq"
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Contact"
+    }
+  }
+}

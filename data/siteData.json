@@ -1,21 +1,25 @@
 {
   "Agri": {
     "fonts": {
-      "googleFontsHref": "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&family=Instrument+Serif:ital@0;1&display=swap",
+      "googleFontsHref": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap",
       "heading": {
-        "family": "Instrument Serif",
-        "fontFamily": "\"Instrument Serif\", Georgia, serif",
+        "family": "Playfair Display",
+        "fontFamily": "\"Playfair Display\", Georgia, serif",
         "cssVariable": "--font-serif",
         "weights": [
-          "400"
+          "400..900"
         ]
       },
       "body": {
-        "family": "Hanken Grotesk",
-        "fontFamily": "\"Hanken Grotesk\", system-ui, sans-serif",
+        "family": "Poppins",
+        "fontFamily": "\"Poppins\", system-ui, sans-serif",
         "cssVariable": "--font-body",
         "weights": [
-          "100..900"
+          "300",
+          "400",
+          "500",
+          "600",
+          "700"
         ]
       }
     },
@@ -61,16 +65,8 @@
                 "component": "AgriGallery1"
               },
               {
-                "key": "Story",
-                "component": "AgriStory1"
-              },
-              {
                 "key": "Faq",
                 "component": "AgriFaq1"
-              },
-              {
-                "key": "Cta",
-                "component": "AgriCta1"
               },
               {
                 "key": "Contact",
@@ -92,7 +88,7 @@
             ],
             "cta": {
               "label": "Book a free soil test",
-              "href": "#cta"
+              "href": "#contact"
             },
             "image": "/images/hero-sunset-field.webp",
             "portrait": {
@@ -289,7 +285,7 @@
             "title": "Our *pricing*",
             "text": "Pay once a season, not every month. Sample prices for this demo.",
             "popularLabel": "Most popular",
-            "ctaHref": "#cta",
+            "ctaHref": "#contact",
             "plans": [
               {
                 "name": "Seed",
@@ -306,7 +302,7 @@
               },
               {
                 "name": "Grow",
-                "price": "₹1,499",
+                "price": "$1,499",
                 "per": "per season",
                 "blurb": "Everything a working farm needs.",
                 "features": [
@@ -321,7 +317,7 @@
               },
               {
                 "name": "Harvest",
-                "price": "₹3,999",
+                "price": "$3,999",
                 "per": "per season",
                 "blurb": "For large farms and cooperatives.",
                 "features": [
@@ -417,19 +413,6 @@
           }
         }
       },
-      "Story": {
-        "variants": {
-          "AgriStory1": {
-            "title": "Our *stories*",
-            "eyebrow": "A farmer's words",
-            "quote": "I used to water by guesswork. Now my phone tells me exactly when to water, and my yield went up by a third in a single season.",
-            "author": "Sunita Devi",
-            "role": "vegetable and wheat farmer, 4 acres",
-            "image": "/images/story-farmer.webp",
-            "alt": "A farmer planting seedlings in a field at sunrise"
-          }
-        }
-      },
       "Faq": {
         "variants": {
           "AgriFaq1": {
@@ -468,22 +451,6 @@
           }
         }
       },
-      "Cta": {
-        "variants": {
-          "AgriCta1": {
-            "eyebrow": "Start today",
-            "title": "Your first soil test is *on us.*",
-            "text": "Leave your email and an agronomist will call you within a day. No card, no spam.",
-            "image": "/images/seedling-pots.webp",
-            "form": {
-              "emailLabel": "Email address",
-              "placeholder": "Your email address",
-              "button": "Book my test →",
-              "thanks": "Thank you! Our agronomist will reach out within a day."
-            }
-          }
-        }
-      },
       "Contact": {
         "variants": {
           "AgriContact1": {
@@ -501,10 +468,6 @@
               {
                 "label": "Office",
                 "type": "address"
-              },
-              {
-                "label": "Hours",
-                "type": "hours"
               }
             ],
             "form": {
@@ -600,10 +563,6 @@
         "href": "#gallery"
       },
       {
-        "label": "Stories",
-        "href": "#story"
-      },
-      {
         "label": "FAQ",
         "href": "#faq"
       }
@@ -642,10 +601,6 @@
             {
               "label": "Gallery",
               "href": "#gallery"
-            },
-            {
-              "label": "Farmer stories",
-              "href": "#story"
             },
             {
               "label": "FAQ",

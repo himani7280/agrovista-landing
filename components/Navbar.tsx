@@ -5,9 +5,9 @@ import { useEffect, useRef, useState } from "react";
 import { nav as links, site } from "@/data/data";
 import { Entrance } from "./Entrance";
 
-const spyIds = ["about", "work", "how", "pricing", "gallery", "story", "faq", "cta", "contact"] as const;
+const spyIds = ["about", "work", "how", "pricing", "gallery", "faq", "contact"] as const;
 
-const hrefForSection = (id: string) => (id === "cta" ? "#faq" : `#${id}`);
+const hrefForSection = (id: string) => `#${id}`;
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
@@ -69,7 +69,7 @@ export function Navbar() {
   };
 
   return (
-    <header id="top" className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
+    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
       <nav
         className={`mx-auto flex max-w-7xl items-center justify-between gap-4 rounded-full bg-[#f6f1e4]/95 py-1.5 pl-5 pr-2 text-[#12281b] backdrop-blur-md transition-all duration-500 ${
           scrolled ? "shadow-[0_12px_40px_-12px_rgb(0_0_0/0.45)]" : "shadow-[0_8px_30px_-14px_rgb(0_0_0/0.35)]"

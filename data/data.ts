@@ -27,9 +27,7 @@ export const agriContent = {
   promise: sections.Promise.variants.AgriPromise1,
   pricing: sections.Pricing.variants.AgriPricing1,
   gallery: sections.Gallery.variants.AgriGallery1,
-  story: sections.Story.variants.AgriStory1,
   faq: sections.Faq.variants.AgriFaq1,
-  cta: sections.Cta.variants.AgriCta1,
   contact: sections.Contact.variants.AgriContact1,
 };
 
@@ -45,9 +43,7 @@ export const howItWorks = agriContent.howItWorks;
 export const promise = agriContent.promise;
 export const pricing = agriContent.pricing;
 export const gallery = agriContent.gallery;
-export const story = agriContent.story;
 export const faq = agriContent.faq;
-export const cta = agriContent.cta;
 export const contact = agriContent.contact;
 
 // Types derived from the JSON

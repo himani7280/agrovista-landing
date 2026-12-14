@@ -1,5 +1,6 @@
 import { pricing, type Plan } from "@/data/data";
 import { Accent } from "./Accent";
+
 import { Reveal } from "./Reveal";
 
 export function Pricing() {

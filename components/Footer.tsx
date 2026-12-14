@@ -1,8 +1,6 @@
 import Image from "next/image";
 import { footer, site } from "@/data/data";
-import { Accent } from "./Accent";
 import { Icon } from "./Icon";
-import { Reveal } from "./Reveal";
 
 type FooterLink = { label: string; href: string };
 
@@ -29,26 +27,7 @@ const LinkColumn = ({ title, links }: LinkColumnProps) => (
 export function Footer() {
   return (
     <footer className="overflow-hidden bg-[#12281b] text-[#f6f1e4]">
-      <div className="mx-auto max-w-7xl px-6 pt-10">
-        <Reveal>
-          <div className="flex flex-col justify-between gap-6 border-b border-[#f6f1e4]/15 pb-7 md:flex-row md:items-center">
-            <h2 className="font-(family-name:--font-serif) text-[clamp(2rem,4vw,3.4rem)] leading-none tracking-tight">
-              <Accent text={footer.title} className="text-[#f0883a]" />
-            </h2>
-            <a
-              href={`mailto:${site.email}`}
-              className="group inline-flex w-fit items-center gap-3 rounded-full border border-[#f6f1e4]/30 py-2 pl-6 pr-2 font-medium transition hover:border-[#f0883a] hover:bg-[#f0883a] hover:text-[#12281b]"
-            >
-              {site.email}
-              <span className="grid size-9 place-items-center rounded-full bg-[#f0883a] text-[#12281b] transition group-hover:-rotate-45 group-hover:bg-[#12281b] group-hover:text-[#f0883a]">
-                <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-                  <path d="M5 12h14M13 6l6 6-6 6" />
-                </svg>
-              </span>
-            </a>
-          </div>
-        </Reveal>
-
+      <div className="mx-auto max-w-7xl px-6 pt-4">
         <div className="grid gap-8 py-7 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.8fr_0.8fr_1.4fr]">
           <div>
             <a href="#top" aria-label={`${site.name}, back to top`} className="inline-block">
@@ -71,9 +50,11 @@ export function Footer() {
             </ul>
           </div>
 
+          <div className="grid grid-cols-2 gap-8 sm:contents">
           {footer.columns.map((col) => (
             <LinkColumn key={col.title} title={col.title} links={col.links} />
           ))}
+          </div>
 
           <address className="not-italic">
             <p className="text-xs uppercase tracking-[0.2em] text-[#f0883a]">{footer.contactTitle}</p>

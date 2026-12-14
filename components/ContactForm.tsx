@@ -19,7 +19,7 @@ export function ContactForm() {
   };
 
   return (
-    <div className="relative lg:rotate-[1.5deg] lg:transition-transform lg:duration-500 lg:hover:rotate-0">
+    <div className="relative lg:transition-transform lg:duration-500 lg:hover:rotate-[2deg]">
       <span className="absolute -top-3.5 left-6 z-10 rounded-full bg-[#d9601f] px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#f6f1e4] shadow-lg">
         {form.badge}
       </span>

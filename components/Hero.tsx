@@ -42,7 +42,8 @@ const lineDelays = [250, 620];
 
 export function Hero() {
   return (
-    <section className="relative isolate flex min-h-[min(100svh,460px)] flex-col sm:min-h-[min(100svh,860px)] overflow-hidden bg-[#12281b] text-[#f6f1e4]">
+    <>
+    <section id="top" className="relative isolate flex h-svh min-h-[480px] flex-col overflow-hidden bg-[#12281b] text-[#f6f1e4]">
       <Parallax className="absolute inset-0 -z-20" speed={0.08}>
         <Entrance className="absolute inset-0" duration="duration-[24000ms]" hidden="scale-[1.14]">
           <Image
@@ -59,7 +60,7 @@ export function Hero() {
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#12281b]/90 via-[#12281b]/55 to-[#12281b]/10" />
       <div className="absolute inset-0 -z-10 bg-gradient-to-b from-[#12281b]/50 via-transparent to-[#12281b]/80" />
 
-      <div className="mx-auto grid w-full max-w-7xl flex-1 items-center gap-12 px-6 pb-6 pt-24 sm:pb-12 sm:pt-32 lg:grid-cols-[1.2fr_0.8fr]">
+      <div className="mx-auto grid w-full max-w-7xl min-h-0 flex-1 items-center gap-12 px-6 pb-6 pt-24 sm:pb-10 sm:pt-28 lg:grid-cols-[1.2fr_0.8fr]">
         <div>
           <Entrance delay={100}>
             <p className="flex items-center gap-4 text-xs font-medium uppercase tracking-[0.28em] text-[#f0883a]">
@@ -68,7 +69,7 @@ export function Hero() {
             </p>
           </Entrance>
 
-          <h1 className="mt-5 sm:mt-7 font-(family-name:--font-serif) text-[clamp(2.5rem,7vw,6.8rem)] leading-[0.95] tracking-tight">
+          <h1 className="mt-5 sm:mt-7 font-(family-name:--font-serif) text-[clamp(2.4rem,6vw,5.6rem)] leading-[0.95] tracking-tight">
             {hero.headline.map((line, i) => (
               <span key={line} className="block">
                 <Words text={line} delay={lineDelays[i] ?? 250 + i * 370} />
@@ -91,7 +92,7 @@ export function Hero() {
           </Entrance>
         </div>
 
-        <Entrance delay={500} className="relative mx-auto hidden aspect-[3/4] w-full max-w-sm lg:ml-auto lg:block">
+        <Entrance delay={500} className="relative mx-auto hidden aspect-[3/4] w-full max-w-[20rem] lg:ml-auto lg:mr-8 lg:block">
           <div aria-hidden className="absolute inset-0 -rotate-6 rounded-full bg-[#d9601f]/90" />
           <div aria-hidden className="absolute inset-0 rotate-6 rounded-full border border-[#f0883a]/70" />
           <div className="absolute inset-x-[5%] inset-y-[2%] overflow-hidden rounded-full shadow-2xl ring-4 ring-[#f6f1e4]/15">
@@ -121,9 +122,10 @@ export function Hero() {
           </div>
         </Entrance>
       </div>
-
+    </section>
+    <section className="bg-[#12281b] text-[#f6f1e4]">
       <Entrance delay={1300}>
-      <dl className="border-t border-[#f6f1e4]/20 bg-[#12281b]/55 backdrop-blur-sm">
+      <dl className="border-t border-[#f6f1e4]/20 bg-[#12281b]">
         <div className="mx-auto grid max-w-7xl grid-cols-2 divide-x divide-[#f6f1e4]/15 sm:grid-cols-4">
           {hero.stats.map((s, i) => (
             <div key={s.label[0]} className="px-5 py-3 sm:px-6 sm:py-7">
@@ -137,5 +139,6 @@ export function Hero() {
       </dl>
       </Entrance>
     </section>
+    </>
   );
 }

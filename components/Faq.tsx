@@ -19,7 +19,7 @@ export function Faq() {
         <Reveal delay={120}>
           <div className="border-t border-[#12281b]/20">
             {faq.items.map((f) => (
-              <details key={f.q} className="group border-b border-[#12281b]/20">
+              <details key={f.q} name="faq" className="group border-b border-[#12281b]/20">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-6 font-(family-name:--font-serif) text-2xl transition hover:text-[#d9601f] sm:text-3xl [&::-webkit-details-marker]:hidden">
                   {f.q}
                   <span className="grid size-10 shrink-0 place-items-center rounded-full border border-[#12281b]/25 transition duration-300 group-open:rotate-45 group-open:border-[#d9601f] group-open:bg-[#d9601f] group-open:text-[#f6f1e4]">
